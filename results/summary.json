@@ -1,0 +1,77 @@
+[
+  {
+    "model": "baseline",
+    "params": {},
+    "epochs_run": 200,
+    "best_epoch": 31,
+    "train_loss": 0.0,
+    "train_acc": 1.0,
+    "val_loss": 0.0886,
+    "val_acc": 0.9733,
+    "test_loss": 0.1221,
+    "test_acc": 0.98,
+    "gap": 0.02
+  },
+  {
+    "model": "dropout",
+    "params": {
+      "dropout": 0.7
+    },
+    "epochs_run": 200,
+    "best_epoch": 179,
+    "train_loss": 0.0001,
+    "train_acc": 1.0,
+    "val_loss": 0.0887,
+    "val_acc": 0.9733,
+    "test_loss": 0.2046,
+    "test_acc": 0.9778,
+    "gap": 0.0222
+  },
+  {
+    "model": "L2 weight decay",
+    "params": {
+      "weight_decay": 0.001
+    },
+    "epochs_run": 200,
+    "best_epoch": 200,
+    "train_loss": 0.0028,
+    "train_acc": 1.0,
+    "val_loss": 0.0583,
+    "val_acc": 0.9777,
+    "test_loss": 0.0779,
+    "test_acc": 0.9778,
+    "gap": 0.0222
+  },
+  {
+    "model": "early stopping",
+    "params": {
+      "patience": 10
+    },
+    "epochs_run": 41,
+    "best_epoch": 31,
+    "train_loss": 0.0016,
+    "train_acc": 1.0,
+    "val_loss": 0.0735,
+    "val_acc": 0.9733,
+    "test_loss": 0.0996,
+    "test_acc": 0.9756,
+    "gap": 0.0244
+  },
+  {
+    "model": "all combined",
+    "params": {
+      "dropout": 0.7,
+      "weight_decay": 0.001,
+      "patience": 10
+    },
+    "epochs_run": 53,
+    "best_epoch": 43,
+    "train_loss": 0.0164,
+    "train_acc": 0.9978,
+    "val_loss": 0.0672,
+    "val_acc": 0.9755,
+    "test_loss": 0.1354,
+    "test_acc": 0.9711,
+    "gap": 0.0267
+  }
+]
